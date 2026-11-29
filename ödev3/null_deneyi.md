@@ -1,0 +1,3 @@
+1. DENEY : Burada kişilerin bilgilerinin olduğu tabloda telefon numaralarını NULL olanları karşılaştırma işlemi yapıyoruz. Buradaki durumda 8 kişi içinden numarası olmayan 3 kişi var  8 kişiden 3 kişinin numarası yok gibi bir tablo çıkacak. (Çalıştırdıktan sonra telefon numarası olmayanları değil olanları gösteriyormuş)
+
+2. DENEY : Yaş ortalamasınına null değerlerin nasıl etki ettiğinbi gösterir. Yaşı girilmeyenler ortalamayı düşürür.
