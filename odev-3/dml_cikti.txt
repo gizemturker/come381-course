@@ -1,0 +1,66 @@
+
+KAMPUS KAFE YONETIM SISTEMI
+ODEV 3 - DML ISLEM CIKTILARI
+
+VERITABANI: PostgreSQL
+
+========================================
+1. UPDATE ISLEMI
+========================================
+
+Islem oncesi sicak icecek fiyatlari:
+
+ name             | price
+------------------|------
+ Turk Kahvesi     | 45
+ Cay              | 20
+ Filtre Kahve     | 60
+
+UPDATE product
+SET price = price + 5
+WHERE category = 'Sıcak İçecek';
+
+UPDATE 3
+
+Guncelleme sonrasi:
+
+ name             | price
+------------------|------
+ Turk Kahvesi     | 50
+ Cay              | 25
+ Filtre Kahve     | 65
+
+========================================
+2. INSERT ISLEMI
+========================================
+
+INSERT INTO order_item (order_id, product_id, quantity)
+VALUES (1, 999, 1);
+
+ERROR: insert or update on table "order_item"
+violates foreign key constraint
+DETAIL: Key (product_id)=(999) is not present
+in table "product".
+
+========================================
+3. ROLLBACK ISLEMI
+========================================
+
+ROLLBACK
+
+ROLLBACK
+
+Islem sonrasi sicak icecek fiyatlari:
+
+ name             | price
+------------------|------
+ Turk Kahvesi     | 45
+ Cay              | 20
+ Filtre Kahve     | 60
+
+SONUC:
+
+UPDATE islemi basarili olmustur.
+INSERT islemi yabanci anahtar kisitlamasi
+nedeniyle basarisiz olmustur.
+ROLLBACK islemi UPDATE degisikligini geri almistir.

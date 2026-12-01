@@ -1,0 +1,13 @@
+
+KAMPUS KAFE YONETIM SISTEMI
+ODEV 3 - SORGU CIKTILARI
+
+Veritabani: PostgreSQL
+
+
+Q1 - Urunlerin listelenmesi
+Q2 - YBS bolumundeki musterilerin listelenmesi
+Q3 - Siparis ve musteri bilgilerinin birlestirilmesi
+Q4 - Siparis kalemlerinin listelenmesi
+Q5 - Musterilerin siparis sayilarinin hesaplanmasi
+Q6 - Urun kategorilerinin ortalama fiyatlarinin hesaplanmasi
